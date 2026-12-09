@@ -32,5 +32,5 @@ I'm a final-year **B.Tech Computer Science and Engineering** student (9.12 CGPA)
 
 ### 📫 Connect With Me
 
-- *LinkedIn:**https://www.linkedin.com/in/shravanivishwanadhula*
+- LinkedIn:*https://www.linkedin.com/in/shravanivishwanadhula*
 - **GitHub:** shravani77287@gmail.com
